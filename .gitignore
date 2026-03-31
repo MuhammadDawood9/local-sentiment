@@ -1,0 +1,36 @@
+# Python cache and compiled files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+venv/
+.venv/
+ENV/
+env/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+*.egg
+
+# Test and coverage files
+.coverage
+.coverage.*
+.pytest_cache/
+htmlcov/
+
+# Notebook checkpoints
+.ipynb_checkpoints
+
+# IDE/editor settings
+.vscode/
+
+# Local configuration
+.env
+
+# OS files
+.DS_Store
+Thumbs.db
